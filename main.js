@@ -2,10 +2,10 @@
  * SAM 成就管理器 — SteamUnlock 插件版。
  *
  * 在 SteamUnlock 中浏览游戏库与成就、筛选稀有成就，并暂存或解锁 Steam 成就。
- * 入口：export default activate(ctx)，页面路由 /plugins/steamunlock-sam-main/home。
+ * 入口：export default activate(ctx)，页面路由 /plugins/steamunlock-sam/home。
  */
 
-const PLUGIN_VERSION = '1.2.12';
+const PLUGIN_VERSION = '1.2.13';
 const RARE_PERCENT = 5;
 
 /* ------------------------------------------------------------------ icons */
@@ -3967,7 +3967,7 @@ export default function activate(ctx) {
   hostCallRunner = (method, ...args) => ctx.call(method, ...args);
   ctx.ui.injectStyle(CSS, 'sam-achievement-manager');
   ctx.registerPage({
-    path: '/plugins/steamunlock-sam-main/home',
+    path: '/plugins/steamunlock-sam/home',
     title: 'SAM 成就管理器',
     icon: 'i-trophy',
     render(container) {

@@ -1,8 +1,8 @@
 {
-  "id": "steamunlock-sam-main",
+  "id": "steamunlock-sam",
   "name": "SAM 成就管理器",
   "name_en": "SAM Achievement Manager",
-  "version": "1.2.12",
+  "version": "1.2.13",
   "author": "yourself",
   "description": "Steam 成就管理器：浏览游戏库与成就、筛选稀有成就、暂存并保存解锁、随机时间解锁、定时解锁、定时批量解锁、定时任务、按 AppID 打开、重置成就。",
   "description_en": "Steam achievement manager: browse library and achievements, filter rare ones, stage & save unlocks, random-time unlock, scheduled unlock, batch scheduled unlock, job queue, open by AppID, reset achievements. Light themed UI.",
