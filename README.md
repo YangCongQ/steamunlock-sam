@@ -39,6 +39,7 @@
 ```
 my-plugin/
 ├─ plugin.json        # SteamUnlock 插件清单（id、入口、权限、版本）
+├─ icon.ico           # 插件图标（16–256px 多尺寸 ICO，金杯 + 开启挂锁）
 ├─ main.js            # 前端页面、样式与交互逻辑
 ├─ backend.py         # Python 后端：成就读取/写入、任务调度、缓存（内嵌 C# helper 源码）
 ├─ cache/             # 运行时生成：成就图标/封面缓存

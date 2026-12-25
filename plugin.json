@@ -8,6 +8,7 @@
   "description_en": "Steam achievement manager: browse library and achievements, filter rare ones, stage & save unlocks, random-time unlock, scheduled unlock, batch scheduled unlock, job queue, open by AppID, reset achievements. Light themed UI.",
   "main": "main.js",
   "python": "backend.py",
+  "icon": "icon.png",
   "permissions": [
     "read",
     "python"
