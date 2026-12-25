@@ -41,7 +41,7 @@ my-plugin/
 ├─ plugin.json        # SteamUnlock 插件清单（id、入口、权限、版本）
 ├─ main.js            # 前端页面、样式与交互逻辑
 ├─ backend.py         # Python 后端：成就读取/写入、任务调度、缓存（内嵌 C# helper 源码）
-├─ cache/             # 运行时生成：成就图标/封面缓存（已忽略，不提交）
+├─ cache/             # 运行时生成：成就图标/封面缓存
 ├─ README.md
 ├─ LICENSE
 └─ .gitignore
@@ -67,7 +67,7 @@ my-plugin/
 
 ## 许可证
 
-本项目使用 [MIT License](LICENSE)。你可以自由使用、修改、分发，但需保留版权与许可声明。如果希望修改后的版本也必须开源，可以考虑改用 GPL-3.0。
+本项目使用 [MIT License](LICENSE)。你可以自由使用、修改、分发，但需保留版权与许可声明。
 
 ## 免责声明
 
