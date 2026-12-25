@@ -6,7 +6,7 @@
 职责划分：
 * 页面、表单、预览与计算在 ``main.js``；
 * 写入 Steam 成就、任务队列、后台线程、持久化在 ``backend.py``；
-* 持久化数据存到 ``%APPDATA%\\SteamUnlock\\plugins-data\\my-plugin.json``。
+* 持久化数据存到 ``%APPDATA%\\SteamUnlock\\plugins-data\\steamunlock-sam-main.json``。
 
 只申请 ``read`` + ``python``：成就写入通过 Python 侧的 ``ctx.call`` 完成，
 JS 侧不直接调用任何写 API。
@@ -30,7 +30,7 @@ import time
 import urllib.request
 import uuid
 
-VERSION = '1.2.11'
+VERSION = '1.2.12'
 FINISHED_JOB_RETENTION = 900.0
 MAX_GAP_SECONDS = 7 * 86400
 # Steam 自己的界面组件/缓存入口，不是游戏库条目
