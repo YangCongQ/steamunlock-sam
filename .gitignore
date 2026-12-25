@@ -1,0 +1,22 @@
+# 运行时图片与进度缓存（图标、封面）
+/cache/
+
+# Python 字节码
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 编译产物 / 临时文件
+*.exe
+*.dll
+*.tmp
+*.bak
+*.log
+*.swp
+*~
+
+# 编辑器与系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
